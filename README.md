@@ -1,6 +1,3 @@
-# proje
-Test deployment
-Preview Test
 # Kişisel Portföy
 
 Bu proje, Astro kullanılarak geliştirilmiş kişisel portföy web sitesidir. Site; eğitim bilgilerimi, teknik becerilerimi, projelerimi ve iletişim bilgilerimi içermektedir.
