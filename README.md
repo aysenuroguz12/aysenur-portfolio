@@ -65,11 +65,11 @@ Geliştirme sunucusunu başlatın.
 npm run dev
 ```
 
-Tarayıcıda açın.
+Canlı Demo
 
-```
-http://localhost:4321
-```
+Projenin canlı haline aşağıdaki bağlantıdan ulaşabilirsiniz:
+
+🔗 https://aysenur-portfolio-vert.vercel.app
 
 ---
 
