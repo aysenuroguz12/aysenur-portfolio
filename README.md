@@ -1,4 +1,4 @@
-# Ayşem Oğuz | Kişisel Portföy
+# Ayşenur Oğuz | Kişisel Portföy
 
 Bu proje, Yönetim Bilişim Sistemleri öğrencisi olarak kendimi, çalışmalarımı ve teknik yeteneklerimi sergilemek amacıyla geliştirdiğim kişisel portföy web sitesidir.
 
