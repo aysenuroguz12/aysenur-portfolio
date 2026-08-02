@@ -2,7 +2,7 @@
 
 Bu proje, Yönetim Bilişim Sistemleri öğrencisi olarak kendimi, çalışmalarımı ve teknik yeteneklerimi sergilemek amacıyla geliştirdiğim kişisel portföy web sitesidir.
 
-Modern web teknolojileri kullanılarak oluşturulan bu proje; yazılım geliştirme, veri yönetimi, iş analizi ve dijital ürün geliştirme alanlarına olan ilgimi yansıtmaktadır.
+Modern web teknolojileri kullanılarak oluşturulan oluşturulmuştur.
 
 ## Kullanılan Teknolojiler
 
@@ -50,4 +50,3 @@ https://www.linkedin.com/in/ayşenur-oğuz-4a0b71298
 
 ---
 
-Bu proje, web geliştirme, veri yönetimi ve kişisel portföy oluşturma sürecimde geliştirdiğim bir çalışmadır.
