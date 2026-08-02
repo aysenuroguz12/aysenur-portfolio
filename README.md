@@ -1,60 +1,124 @@
-# Kişisel Portföy
+# Ayşem Oğuz | Kişisel Portföy
 
-Bu proje, Astro kullanılarak geliştirilmiş kişisel portföy web sitesidir. Site; eğitim bilgilerimi, teknik becerilerimi, projelerimi ve iletişim bilgilerimi içermektedir.
+Bu proje, Yönetim Bilişim Sistemleri öğrencisi olarak kendimi, çalışmalarımı ve teknik yeteneklerimi sergilemek amacıyla geliştirdiğim kişisel portföy web sitesidir.
+
+Modern web teknolojileri kullanılarak oluşturulan bu proje; yazılım geliştirme, veri yönetimi, iş analizi ve dijital ürün geliştirme alanlarına olan ilgimi yansıtmaktadır.
 
 ## Kullanılan Teknolojiler
 
-- Astro
-- HTML
-- CSS
-- Node.js
-- GitHub
+* Astro
+* Tailwind CSS
+* HTML5
+* CSS3
+* JavaScript
+* Git & GitHub
+* Cloudflare Pages
+
+## Proje Özellikleri
+
+* Responsive tasarım
+* Mobil ve masaüstü uyumluluk
+* Kişisel tanıtım alanı
+* Eğitim bilgileri bölümü
+* Teknik yetenekler bölümü
+* Proje örnekleri
+* İletişim ve sosyal medya bağlantıları
+* Optimize edilmiş sayfa yapısı
+
+## Proje Yapısı
+
+```bash
+src
+│
+├── pages
+│   └── index.astro
+│
+├── styles
+│   └── global.css
+│
+public
+│
+├── package.json
+└── astro.config.mjs
+```
+
+## Hakkımda
+
+Merhaba, ben Ayşem Oğuz.
+
+Düzce Üniversitesi Yönetim Bilişim Sistemleri bölümünde lisans eğitimime devam ediyorum.
+
+İlgi alanlarım:
+
+* Veri yönetimi
+* İş analizi
+* Web teknolojileri
+* Veritabanı yönetimi
+* Yazılım geliştirme
+* Dijital ürün geliştirme
+
+Öğrendiklerimi projeler geliştirerek uygulamaya ve teknik becerilerimi sürekli geliştirmeye çalışıyorum.
+
+## Projeler
+
+### Kişisel Portföy Web Sitesi
+
+Astro ve Tailwind CSS kullanılarak geliştirilen kişisel tanıtım ve portföy web sitesi.
+
+### Veri Analizi Çalışmaları
+
+Veri yönetimi, veri analizi ve karar destek süreçleri üzerine yapılan çalışmalar.
+
+### Veritabanı Projeleri
+
+SQL ve veritabanı yönetimi konularında geliştirilen uygulamalar.
 
 ## Kurulum
 
-Repoyu klonlayın:
+Projeyi bilgisayarınıza indirmek için:
 
 ```bash
-git clone https://github.com/aysenuroguz12/proje.git
+git clone https://github.com/aysenuroguz12/aysenur-portfolio.git
 ```
 
 Proje klasörüne girin:
 
 ```bash
-cd proje
+cd aysenur-portfolio
 ```
 
-Bağımlılıkları yükleyin:
+Gerekli paketleri yükleyin:
 
 ```bash
 npm install
 ```
 
-Geliştirme sunucusunu başlatın:
+Projeyi çalıştırın:
 
 ```bash
 npm run dev
 ```
 
-## Build
-
-Üretim sürümünü oluşturmak için:
+Tarayıcı üzerinden aşağıdaki adresi açabilirsiniz:
 
 ```bash
-npm run build
+http://localhost:4321
 ```
 
-Projeyi önizlemek için:
+## Canlı Demo
 
-```bash
-npm run preview
-```
+Canlı proje bağlantısı:
 
-## Deployment
+Yakında eklenecek.
 
-Proje Cloudflare Pages üzerinde yayınlanmaktadır.
+## İletişim
 
-- Build Command: `npm run build`
-- Build Output Directory: `dist`
+GitHub:
+https://github.com/aysenuroguz12
 
-`main` dalına yapılan her `push` işleminde otomatik olarak yeniden dağıtım gerçekleştirilir.
+LinkedIn:
+https://www.linkedin.com/in/ayşenur-oğuz-4a0b71298
+
+---
+
+Bu proje, web geliştirme, veri yönetimi ve kişisel portföy oluşturma sürecimde geliştirdiğim bir çalışmadır.
