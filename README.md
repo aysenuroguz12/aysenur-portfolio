@@ -39,7 +39,53 @@ public
 ├── package.json
 └── astro.config.mjs
 ```
+#  Kurulum
 
+Repository'i klonlayın.
+
+```bash
+git clone https://github.com/aysenuroguz12/proje.git
+```
+
+Proje klasörüne girin.
+
+```bash
+cd proje
+```
+
+Bağımlılıkları yükleyin.
+
+```bash
+npm install
+```
+
+Geliştirme sunucusunu başlatın.
+
+```bash
+npm run dev
+```
+
+Tarayıcıda açın.
+
+```
+http://localhost:4321
+```
+
+---
+
+# Build
+
+```bash
+npm run build
+```
+
+Önizleme
+
+```bash
+npm run preview
+```
+
+---
 ## İletişim
 
 GitHub:
