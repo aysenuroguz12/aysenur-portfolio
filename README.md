@@ -9,10 +9,8 @@ Modern web teknolojileri kullanılarak oluşturulan bu proje; yazılım gelişti
 * Astro
 * Tailwind CSS
 * HTML5
-* CSS3
-* JavaScript
 * Git & GitHub
-* Cloudflare Pages
+* Vercel
 
 ## Proje Özellikleri
 
@@ -41,75 +39,6 @@ public
 ├── package.json
 └── astro.config.mjs
 ```
-
-## Hakkımda
-
-Merhaba, ben Ayşem Oğuz.
-
-Düzce Üniversitesi Yönetim Bilişim Sistemleri bölümünde lisans eğitimime devam ediyorum.
-
-İlgi alanlarım:
-
-* Veri yönetimi
-* İş analizi
-* Web teknolojileri
-* Veritabanı yönetimi
-* Yazılım geliştirme
-* Dijital ürün geliştirme
-
-Öğrendiklerimi projeler geliştirerek uygulamaya ve teknik becerilerimi sürekli geliştirmeye çalışıyorum.
-
-## Projeler
-
-### Kişisel Portföy Web Sitesi
-
-Astro ve Tailwind CSS kullanılarak geliştirilen kişisel tanıtım ve portföy web sitesi.
-
-### Veri Analizi Çalışmaları
-
-Veri yönetimi, veri analizi ve karar destek süreçleri üzerine yapılan çalışmalar.
-
-### Veritabanı Projeleri
-
-SQL ve veritabanı yönetimi konularında geliştirilen uygulamalar.
-
-## Kurulum
-
-Projeyi bilgisayarınıza indirmek için:
-
-```bash
-git clone https://github.com/aysenuroguz12/aysenur-portfolio.git
-```
-
-Proje klasörüne girin:
-
-```bash
-cd aysenur-portfolio
-```
-
-Gerekli paketleri yükleyin:
-
-```bash
-npm install
-```
-
-Projeyi çalıştırın:
-
-```bash
-npm run dev
-```
-
-Tarayıcı üzerinden aşağıdaki adresi açabilirsiniz:
-
-```bash
-http://localhost:4321
-```
-
-## Canlı Demo
-
-Canlı proje bağlantısı:
-
-Yakında eklenecek.
 
 ## İletişim
 
