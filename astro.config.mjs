@@ -1,7 +1,12 @@
-import { defineConfig } from "astro/config";
+import { defineConfig } from 'astro/config';
+import tailwindcss from '@tailwindcss/vite';
+import vercel from '@astrojs/vercel';
 
+// https://astro.build/config
 export default defineConfig({
-  server: {
-    host: true,
-  },
+  output: 'server', // Vercel üzerinde SSR/dinamik özellikler için önerilir
+  adapter: vercel(),
+  vite: {
+    plugins: [tailwindcss()]
+  }
 });
