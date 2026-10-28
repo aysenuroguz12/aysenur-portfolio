@@ -1,236 +1,222 @@
-/* Google Font */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
 
-/* Genel Ayarlar */
+@theme {
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  --color-ink: #1e293b;
+  --color-paper: #f8fafc;
+  --color-panel: #ffffff;
+  --color-accent: #2563eb;
+  --color-accent-2: #06b6d4;
+  --color-accent-dim: #dbeafe;
+  --color-line: #e2e8f0;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: "Poppins", sans-serif;
-    background-color: #f8fafc;
-    color: #334155;
-    line-height: 1.8;
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  line-height: 1.7;
+  overflow-x: hidden;
 }
 
-/* Ana İçerik */
-
-.container {
-    width: 90%;
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 60px 20px;
+::selection {
+  background: var(--color-accent);
+  color: #fff;
 }
 
-/* Hero */
-
-.hero {
-    text-align: center;
-    padding: 80px 0 60px;
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
 }
 
-.hero h1 {
-    font-size: 3rem;
-    color: #1e3a8a;
-    margin-bottom: 15px;
+/* ---- Bölüm başlıkları: altında gradient çizgi ---- */
+section > h2 {
+  position: relative;
+  padding-bottom: 0.75rem;
 }
 
-.hero h2 {
-    font-size: 1.4rem;
-    color: #2563eb;
-    font-weight: 500;
-    margin-bottom: 25px;
+section > h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 3.5rem;
+  height: 4px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-2));
+  transition: width 0.6s ease;
 }
 
-.hero p {
-    max-width: 700px;
-    margin: auto;
-    color: #64748b;
+section.is-visible > h2::after {
+  width: 7rem;
 }
 
-/* Bölümler */
-
-section {
-    margin-top: 70px;
+/* ---- Hero arka planı ---- */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(37, 99, 235, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 99, 235, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+  background-position: center center;
 }
 
-section h2 {
-    font-size: 2rem;
-    color: #1e3a8a;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #dbeafe;
-    padding-bottom: 10px;
+.glow-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(90px);
+  opacity: 0.3;
+  pointer-events: none;
+  animation: float 12s ease-in-out infinite;
 }
 
-/* Kartlar */
-
-.card {
-    background: #ffffff;
-    padding: 30px;
-    border-radius: 14px;
-    margin-bottom: 25px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+.glow-orb:nth-of-type(2) {
+  animation-duration: 16s;
+  animation-direction: reverse;
 }
 
-.card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -40px) scale(1.1); }
 }
 
-.card p {
-    color: #475569;
+/* ---- Scroll ile beliren bölümler ---- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
 }
 
-/* Yetenekler */
-
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
-.skill-card {
-    background: #ffffff;
-    padding: 25px;
-    border-radius: 12px;
-    text-align: center;
-    border: 1px solid #e2e8f0;
-    transition: .3s;
+/* ---- Terminal ---- */
+.terminal {
+  width: min(100%, 28rem);
+  background: rgba(15, 23, 42, 0.94);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  border-radius: 0.95rem;
+  overflow: hidden;
+  box-shadow: 0 24px 50px -20px rgba(37, 99, 235, 0.45);
 }
 
-.skill-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(37, 99, 235, .15);
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: rgba(15, 23, 42, 0.8);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
 }
 
-.skill-card h3 {
-    color: #2563eb;
-    margin-bottom: 10px;
+.terminal-dot {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
 }
 
-/* Projeler */
-
-.project-grid {
-    display: grid;
-    gap: 25px;
+.terminal-body {
+  min-height: 3.5rem;
+  padding: 1rem 1.1rem;
+  color: #e2e8f0;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
 }
 
+.terminal-cursor {
+  display: inline-block;
+  width: 0.6ch;
+  height: 1.2em;
+  background: var(--color-accent-2);
+  vertical-align: text-bottom;
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ---- Kartlar (projeler, sertifikalar) ---- */
 .project-card {
-    background: #ffffff;
-    padding: 30px;
-    border-radius: 14px;
-    border-left: 5px solid #2563eb;
-    box-shadow: 0 8px 20px rgba(0,0,0,.05);
-    transition: .3s;
+  position: relative;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
 .project-card:hover {
-    transform: translateY(-5px);
+  transform: translateY(-6px);
+  box-shadow: 0 22px 40px -22px rgba(37, 99, 235, 0.4);
 }
 
-.project-card h3 {
-    margin-bottom: 10px;
-    color: #1e3a8a;
+.project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-2));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
 }
 
-.project-card span {
-    display: block;
-    margin-bottom: 15px;
-    color: #64748b;
-    font-size: .9rem;
+.project-card:hover::before {
+  opacity: 1;
 }
 
-/* Bağlantılar */
-
-a {
-    color: #2563eb;
-    text-decoration: none;
+/* ---- Yetenek etiketleri ---- */
+.skill-tag {
+  display: inline-block;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
-a:hover {
-    text-decoration: underline;
+.skill-tag:hover {
+  transform: translateY(-3px) scale(1.05);
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-2));
+  border-color: transparent;
+  color: #fff;
 }
 
-/* İletişim */
-
-.contact {
-    text-align: center;
+/* ---- Bağlantı altı çizgisi ---- */
+.link-underline {
+  position: relative;
 }
 
-.contact p {
-    margin-bottom: 15px;
+.link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-2));
+  transition: width 0.3s ease;
 }
 
-.social-links {
-    margin-top: 20px;
+.link-underline:hover::after {
+  width: 100%;
 }
 
-.social-links a {
-    display: inline-block;
-    margin: 8px;
-    padding: 12px 22px;
-    background: #2563eb;
-    color: white;
-    border-radius: 8px;
-    transition: .3s;
-}
-
-.social-links a:hover {
-    background: #1d4ed8;
-    text-decoration: none;
-}
-
-/* Footer */
-
-footer {
-    margin-top: 80px;
-    padding: 30px 0;
-    text-align: center;
-    color: #64748b;
-    border-top: 1px solid #e2e8f0;
-}
-
-/* Responsive */
-
-@media (max-width: 768px) {
-
-    .container {
-        width: 95%;
-        padding: 40px 15px;
-    }
-
-    .hero {
-        padding-top: 40px;
-    }
-
-    .hero h1 {
-        font-size: 2.2rem;
-    }
-
-    .hero h2 {
-        font-size: 1.2rem;
-    }
-
-    section h2 {
-        font-size: 1.7rem;
-    }
-
-    .card,
-    .project-card,
-    .skill-card {
-        padding: 20px;
-    }
-
-    .social-links a {
-        display: block;
-        margin: 10px auto;
-        max-width: 220px;
-    }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
 }
