@@ -4,7 +4,7 @@ import vercel from '@astrojs/vercel';
 
 // https://astro.build/config
 export default defineConfig({
-  output: 'server', // Vercel üzerinde SSR/dinamik özellikler için önerilir
+  output: 'static', // 'server' yerine 'static' yapıyoruz
   adapter: vercel(),
   vite: {
     plugins: [tailwindcss()]
