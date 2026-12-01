@@ -1,0 +1,22 @@
+---
+const skills = [
+  { title: "Programlama", items: ["Python", "C#", "JavaScript"] },
+  { title: "Web", items: ["HTML", "CSS", "Astro", "Tailwind CSS"] },
+  { title: "Veri", items: ["SQL", "Veri Analizi"] },
+];
+---
+
+<section id="skills" class="reveal px-6 py-20 md:px-20">
+  <div class="mx-auto max-w-5xl">
+    <p class="mb-2 font-mono text-sm text-accent">03 / Yetenekler</p>
+    <h2 class="font-display text-3xl font-bold">Teknik Yetenekler</h2>
+    <div class="mt-8 grid gap-5 md:grid-cols-3">
+      {skills.map((group) => (
+        <article class="rounded-2xl border border-line bg-white p-6">
+          <h3 class="font-display text-lg font-bold">{group.title}</h3>
+          <div class="mt-4 flex flex-wrap gap-2">{group.items.map((item) => <span class="skill-tag rounded-full border border-line px-3 py-1 text-sm">{item}</span>)}</div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
